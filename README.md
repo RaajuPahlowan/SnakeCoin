@@ -1,6 +1,6 @@
 # SnakeCoin
 
-A tiny educational blockchain written in under 50 lines of Python. SnakeCoin demonstrates the core idea behind a blockchain — a chain of blocks where each block is cryptographically linked to the one before it through a SHA-256 hash, making the chain tamper-evident.
+A tiny educational blockchain written in under 50 lines of Python. SnakeCoin demonstrates the core idea behind a blockchain, a chain of blocks where each block is cryptographically linked to the one before it through a SHA-256 hash, making the chain tamper-evident.
 
 This project is intended as a learning exercise, not a real cryptocurrency.
 
